@@ -1,0 +1,61 @@
+body{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: #FFFEEF;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    width: 100vw;
+    height: auto;  
+    justify-content: center;
+    
+}
+#Logo{
+    position: absolute;
+    top: 0;
+    margin-left: 40%;
+    margin-top: -15vh;
+    height: 150vh;
+    width: auto;
+    opacity: 30%;
+    display: block;
+    transform: rotate(30deg);
+}
+.lgtx{
+    position: absolute;
+    font-size: 80px;
+    color: #9fd700;
+    font-family: 'kana';
+    animation: fadeln 5s ;
+    top: 0vh;
+    margin-top: 30vh;
+    left: 0vw;
+    margin-left: 30vw;
+}
+.texte{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 0vh;
+    margin-top: 45vh;
+    left: 0vw;
+    margin-left: 32.5vw;
+    text-align: center;
+    font-size: 20px;
+}
+#Deux{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 15px;
+}
+
+#P3{
+    color: #9fd700;
+    font-family: 'kana';
+}
+
+@keyframes fadeln{
+    0%{opacity: 0;}
+    100%{opacity: 1;}
+}

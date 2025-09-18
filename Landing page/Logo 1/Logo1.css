@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: #FFFEEF;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    width: 100vw;
+    height: auto;  
+    justify-content: center;
+    
+}
+#Logo{
+    position: absolute;
+    top: 0;
+    margin-left: 40%;
+    margin-top: -15vh;
+    height: 150vh;
+    width: auto;
+    opacity: 30%;
+    display: block;
+    transform: rotate(30deg);
+    animation: slideY 5s  ;
+}
+.lgtx{
+    position: absolute;
+    font-size: 80px;
+    margin-left: 50px;
+    animation: fadeln 4s ;
+    color: #9fd700;
+    font-family: 'kana';
+    animation: fadeln 5s ;
+    top: 0vh;
+    margin-top: 40vh;
+    left: 0vw;
+    margin-left: 30vw;
+}
+@keyframes slideY {
+  from {
+    transform: rotate(30deg) translateY(-15vh); /* rotation + position initiale */
+  }
+  to {
+    transform: rotate(30deg) translateY(0vh); /* rotation + slide */
+  }
+}
+
+@keyframes fadeln{
+    0%{opacity: 0;}
+    100%{opacity: 1;}
+}
